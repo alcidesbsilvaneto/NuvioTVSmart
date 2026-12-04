@@ -99,6 +99,7 @@ export function createPlayerScreenMethods32() {
       if (runSlowTick) {
         syncPlayerPlaybackBadges(this, PlayerController, renderPlayerImageBadgeChip, getTrackLanguageLabel);
       }
+      this.refreshNerdStats?.();
       const isLivePlayback = this.isLivePlayback();
       const watchedMs = this.liveWatchClock.update(
         isLivePlayback,

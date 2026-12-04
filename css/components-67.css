@@ -1,0 +1,51 @@
+/* Player nerd stats panel (Settings > Playback > Nerd Stats). */
+.player-nerd-stats {
+  position: absolute;
+  top: min(2.5vw, 48px);
+  left: min(3.33vw, 64px);
+  z-index: 33;
+  min-width: min(16vw, 300px);
+  max-width: min(26vw, 500px);
+  padding: min(0.73vw, 14px) min(0.94vw, 18px);
+  border-radius: min(0.63vw, 12px);
+  background: rgba(0, 0, 0, 0.72);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32);
+  color: #ffffff;
+  font-size: min(1.15vw, 22px);
+  line-height: 1.35;
+  pointer-events: none;
+  box-sizing: border-box;
+  opacity: 1;
+  transition: opacity 180ms ease;
+}
+
+.player-nerd-stats.hidden {
+  opacity: 0;
+}
+
+.player-nerd-stats-title {
+  margin-bottom: min(0.31vw, 6px);
+  color: #4caf50;
+  font-size: min(0.94vw, 18px);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.player-nerd-stats-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.player-nerd-stats-label {
+  margin-right: min(1.25vw, 24px);
+  color: rgba(255, 255, 255, 0.68);
+  white-space: nowrap;
+}
+
+.player-nerd-stats-value {
+  font-weight: 600;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}

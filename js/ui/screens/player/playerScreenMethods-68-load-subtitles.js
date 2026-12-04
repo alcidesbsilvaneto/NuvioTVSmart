@@ -251,6 +251,10 @@ export function createPlayerScreenMethods68() {
         this.showStreamInfo();
         return;
       }
+      if (action === "speedTest") {
+        this.startPlayerSpeedTest();
+        return;
+      }
       if (action === "more") {
         this.stickyProgressFocus = false;
         this.moreActionsVisible = true;

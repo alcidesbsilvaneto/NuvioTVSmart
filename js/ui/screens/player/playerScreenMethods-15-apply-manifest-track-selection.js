@@ -139,6 +139,8 @@ export function createPlayerScreenMethods15() {
               <div class="player-torrent-overlay-detail"></div>
             </div>
 
+            <div id="playerNerdStats" class="player-nerd-stats hidden" aria-hidden="true"></div>
+
             <div id="playerParentalGuide" class="player-parental-guide hidden"></div>
             <div id="playerSkipIntro" class="player-skip-intro hidden"></div>
 
@@ -242,6 +244,7 @@ export function createPlayerScreenMethods15() {
             torrentOverlay: uiRoot.querySelector("#playerTorrentOverlay"),
             torrentOverlaySpeed: uiRoot.querySelector("#playerTorrentOverlay .player-torrent-overlay-speed"),
             torrentOverlayDetail: uiRoot.querySelector("#playerTorrentOverlay .player-torrent-overlay-detail"),
+            nerdStats: uiRoot.querySelector("#playerNerdStats"),
             loadingIdentity: uiRoot.querySelector(".player-loading-identity"),
             loadingLogoStack: uiRoot.querySelector(".player-loading-logo-stack"),
             loadingLogoBase: uiRoot.querySelector(".player-loading-logo-base"),
@@ -303,6 +306,10 @@ export function createPlayerScreenMethods15() {
         seekDirectionText: "",
         progressFocused: false
       };
+      // The panel node is new after a re-render; drop the cached markup so it refills.
+      this.nerdStatsMarkup = "";
+      this.nerdStatsVisible = undefined;
+      this.nerdStatsRefreshedAt = 0;
       this.refreshLoadingOverlayPresentation();
       this.renderStartupErrorOverlay();
     },

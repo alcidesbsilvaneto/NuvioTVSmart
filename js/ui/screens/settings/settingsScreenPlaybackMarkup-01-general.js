@@ -106,6 +106,43 @@ export function renderPlaybackGeneralBody(model) {
               subtitle: t("playback_show_clock_sub", {}, "Show current time and end time while controls are visible."),
               checked: Boolean(model.player.osdClockEnabled)
             })}
+            ${this.renderToggleRow({
+              focusKey: "playback:nerdStats",
+              title: t("playback_nerd_stats", {}, "Nerd Stats"),
+              subtitle: t("playback_nerd_stats_sub", {}, "Show a live stats panel on the player."),
+              checked: model.player.nerdStatsEnabled === true
+            })}
+            ${[
+              ["nerdStatsNetworkSpeed", "network_speed", "Network Speed", "Show how fast the stream is downloading."],
+              [
+                "nerdStatsDownloadProgress",
+                "download_progress",
+                "Downloaded",
+                "Show how much of the video is downloaded and how much is buffered ahead."
+              ],
+              [
+                "nerdStatsPlaybackDetails",
+                "playback_details",
+                "Playback Details",
+                "Show the player engine, resolution and dropped frames."
+              ],
+              [
+                "nerdStatsSpeedTestButton",
+                "speed_test_button",
+                "Speed Test Button",
+                "Add a button to the player controls that runs a quick internet speed test."
+              ]
+            ]
+              .map(([field, key, title, subtitle]) =>
+                this.renderToggleRow({
+                  focusKey: `playback:${field}`,
+                  title: t(`playback_nerd_stats_${key}`, {}, title),
+                  subtitle: t(`playback_nerd_stats_${key}_sub`, {}, subtitle),
+                  checked: model.player[field] !== false,
+                  disabled: model.player.nerdStatsEnabled !== true
+                })
+              )
+              .join("")}
             ${this.renderActionRow({
               focusKey: "playback:nextEpisodeThresholdMode",
               title: t("settings.playback.nextEpisodeThresholdMode.title", {}, "Next episode threshold"),

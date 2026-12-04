@@ -103,6 +103,13 @@ export function registerPlaybackActionsPart01(model) {
   togglePlayerSetting("playback:parentalGuide", "parentalGuideEnabled");
   togglePlayerSetting("playback:chapters", "chaptersEnabled");
   togglePlayerSetting("playback:chapterTitle", "chapterTitleEnabled");
+  togglePlayerSetting("playback:nerdStats", "nerdStatsEnabled");
+  ["nerdStatsNetworkSpeed", "nerdStatsDownloadProgress", "nerdStatsPlaybackDetails", "nerdStatsSpeedTestButton"].forEach((field) =>
+    this.actionMap.set(`playback:${field}`, () => {
+      if (PlayerSettingsStore.get().nerdStatsEnabled !== true) return;
+      PlayerSettingsStore.set({ [field]: PlayerSettingsStore.get()[field] === false });
+    })
+  );
   ["intro", "recap", "outro", "movie-credits"].forEach((type) =>
     this.actionMap.set(`playback:autoSkip:${type}`, () => {
       const current = PlayerSettingsStore.get().autoSkipSegmentTypes || [];
