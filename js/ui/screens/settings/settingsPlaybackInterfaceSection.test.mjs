@@ -42,6 +42,11 @@ test("Player Interface group carries the same overlays and details as Android TV
     "playback:loadingStatus",
     "playback:pauseOverlay",
     "playback:osdClock",
+    "playback:nerdStats",
+    "playback:nerdStatsNetworkSpeed",
+    "playback:nerdStatsDownloadProgress",
+    "playback:nerdStatsPlaybackDetails",
+    "playback:nerdStatsSpeedTestButton",
     "playback:parentalGuide",
     "playback:chapters",
     "playback:chapterTitle"

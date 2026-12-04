@@ -105,6 +105,15 @@ export function createPlayerScreenMethods28() {
         });
       }
 
+      if (this.isNerdStatsSpeedTestButtonVisible?.()) {
+        base.push({
+          action: "speedTest",
+          icon: "assets/icons/ic_player_speed_test.svg",
+          useMask: true,
+          title: t("player_nerd_stats_speed_test", {}, "Speed test")
+        });
+      }
+
       base.push({
         action: "more",
         label: this.moreActionsVisible ? "<" : ">",
