@@ -1,0 +1,5 @@
+# Feature branches merged into every personal build, in this order.
+# One branch name per line. Lines starting with # are skipped.
+# A local branch wins; otherwise origin/<name> (your fork) is used.
+feat/nerd-stats
+feat/dracula-theme
