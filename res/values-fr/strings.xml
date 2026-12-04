@@ -3273,6 +3273,7 @@
     <string name="settings.appearance.themes.arcticBlue">Bleu arctique</string>
     <string name="settings.appearance.themes.graphite">Graphite</string>
     <string name="settings.appearance.themes.custom">Personnalisé</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="common.none">Aucun</string>
     <string name="common.unknown">Inconnu</string>
     <string name="detail.library">Bibliothèque</string>

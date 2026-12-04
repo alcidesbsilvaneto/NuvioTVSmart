@@ -7,6 +7,7 @@ const SUPPORTER_THEME_ENTITLEMENTS = Object.freeze({
 });
 
 const STANDARD_THEME_IDS = Object.freeze([
+  "DRACULA",
   "WHITE",
   "CRIMSON",
   "OCEAN",

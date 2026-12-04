@@ -3351,6 +3351,7 @@
     <string name="settings.appearance.themes.arcticBlue">Blu arktike</string>
     <string name="settings.appearance.themes.graphite">Grafit</string>
     <string name="settings.appearance.themes.custom">I personalizuar</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="settings.dialogs.playerPreference">Përparësia e lojtarit</string>
     <string name="settings.dialogs.preferredSubtitleLanguage">Gjuha e preferuar e titrave.</string>
     <string name="settings.dialogs.subtitleRenderMode">Modi i paraqitjes së titrave</string>

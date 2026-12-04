@@ -139,6 +139,25 @@ const palettes = {
     "--focus-bg": "#30343a",
     "--accent-gradient": "linear-gradient(90deg, #f3f5f7 0%, #aab2be 50%, #687381 100%)"
   },
+  // Dracula (draculatheme.com/spec). Surfaces step up Background Dark ->
+  // Background -> Background Light so panels read on the darker page; purple is
+  // the accent, pink the focus ring, and greys are lifted toward Comment so
+  // secondary text stays readable from the couch.
+  DRACULA: {
+    "--bg-color": "#21222c",
+    "--bg-elevated": "#282a36",
+    "--card-bg": "#343746",
+    "--secondary-color": "#bd93f9",
+    "--secondary-variant": "#ff79c6",
+    "--on-secondary": "#21222c",
+    "--text-color": "#f8f8f2",
+    "--text-secondary": "#b5bccf",
+    "--text-tertiary": "#8893b8",
+    "--border-color": "#44475a",
+    "--focus-color": "#ff79c6",
+    "--focus-bg": "#49415f",
+    "--accent-gradient": "linear-gradient(90deg, #8be9fd 0%, #bd93f9 50%, #ff79c6 100%)"
+  },
   WHITE: {
     "--bg-color": "#0d0d0d",
     "--bg-elevated": "#1a1a1a",

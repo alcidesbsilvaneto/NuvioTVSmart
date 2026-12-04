@@ -3131,6 +3131,7 @@
     <string name="settings.appearance.themes.arcticBlue">Arctisch blauw</string>
     <string name="settings.appearance.themes.graphite">Grafiet</string>
     <string name="settings.appearance.themes.custom">Aangepast</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="common.none">Geen</string>
     <string name="common.unknown">Onbekend</string>
     <string name="detail.library">Bibliotheek</string>

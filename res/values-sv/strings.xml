@@ -2940,6 +2940,7 @@
     <string name="settings.appearance.themes.arcticBlue">Arctic Blue</string>
     <string name="settings.appearance.themes.graphite">Graphite</string>
     <string name="settings.appearance.themes.custom">Anpassad</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="settings.dialogs.playerPreference">Spelarinställningar</string>
     <string name="settings.dialogs.preferredSubtitleLanguage">Önskat språk för undertexter</string>
     <string name="settings.dialogs.subtitleRenderMode">Visningsläge för undertexter</string>

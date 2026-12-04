@@ -2989,6 +2989,7 @@
     <string name="settings.appearance.themes.arcticBlue">Arktická modř</string>
     <string name="settings.appearance.themes.graphite">Graphite</string>
     <string name="settings.appearance.themes.custom">Vlastní</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="settings.dialogs.playerPreference">Předvolby přehrávače</string>
     <string name="settings.dialogs.preferredSubtitleLanguage">Preferovaný jazyk titulků.</string>
     <string name="settings.dialogs.subtitleRenderMode">Režim zobrazení titulků</string>

@@ -3275,6 +3275,7 @@
     <string name="settings.appearance.themes.arcticBlue">Kutup Mavisi</string>
     <string name="settings.appearance.themes.graphite">Grafit</string>
     <string name="settings.appearance.themes.custom">Özel</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="common.none">Hiçbiri</string>
     <string name="common.unknown">Bilinmiyor</string>
     <string name="detail.library">Kütüphane</string>

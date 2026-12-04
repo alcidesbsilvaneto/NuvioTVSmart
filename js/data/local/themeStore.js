@@ -37,7 +37,9 @@ const THEME_BY_ACCENT = new Map([
   ["#3185f5", "ARCTIC_BLUE"],
   ["#4de3ff", "ARCTIC_BLUE"],
   ["#aab2be", "GRAPHITE"],
-  ["#f3f5f7", "GRAPHITE"]
+  ["#f3f5f7", "GRAPHITE"],
+  ["#bd93f9", "DRACULA"],
+  ["#ff79c6", "DRACULA"]
 ]);
 
 const ACCENT_BY_THEME = {
@@ -52,7 +54,8 @@ const ACCENT_BY_THEME = {
   JADE: "#22d37c",
   ROSE_GOLD: "#ec70a9",
   ARCTIC_BLUE: "#3185f5",
-  GRAPHITE: "#aab2be"
+  GRAPHITE: "#aab2be",
+  DRACULA: "#bd93f9"
 };
 
 export function accentColorForTheme(themeName) {

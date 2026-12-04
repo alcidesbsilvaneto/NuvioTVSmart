@@ -3192,6 +3192,7 @@
     <string name="settings.appearance.themes.arcticBlue">Αρκτικό</string>
     <string name="settings.appearance.themes.graphite">Γραφίτης</string>
     <string name="settings.appearance.themes.custom">Προσαρμ.</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="settings.dialogs.playerPreference">Προτιμήσεις προγράμματος αναπαραγωγής</string>
     <string name="settings.dialogs.preferredSubtitleLanguage">Προτιμώμενη γλώσσα υποτίτλων.</string>
     <string name="settings.dialogs.subtitleRenderMode">Λειτουργία απεικόνισης υποτίτλων</string>

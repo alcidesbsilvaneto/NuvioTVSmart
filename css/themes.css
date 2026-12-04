@@ -1,0 +1,175 @@
+/* ==========================================================================
+   Dracula theme layer
+   --------------------------------------------------------------------------
+   The palette tokens live in js/ui/theme/themeColors.js (DRACULA). This file
+   only holds what tokens cannot express, scoped to the theme attribute that
+   ThemeManager writes on <html>, so every other theme renders exactly as
+   before. It is bundled last, so these rules win at equal weight.
+
+   Visual rules for the theme:
+     - Focus ring: Pink. Every focused card and row is outlined in pink.
+     - Focus fill: Purple with dark ink text, where the stock UI turns white.
+     - Rest fill:  Foreground (#f8f8f2) instead of pure white, ink instead of
+                   pure black, so bright pills sit in the palette on OLED.
+     - Danger:     Red fill on focus. Progress: the Dracula gradient.
+   Colors are Dracula Classic values from draculatheme.com/spec.
+   ========================================================================== */
+
+html[data-nuvio-theme="DRACULA"] {
+  --dracula-fg: #f8f8f2;
+  --dracula-ink: #21222c;
+  --dracula-selection: #44475a;
+  --dracula-comment: #6272a4;
+  --dracula-purple: #bd93f9;
+  --dracula-pink: #ff79c6;
+  --dracula-cyan: #8be9fd;
+  --dracula-green: #50fa7b;
+  --dracula-red: #ff5555;
+  --error-color: #ff5555;
+  --error-bg: rgba(255, 85, 85, 0.18);
+}
+
+html[data-nuvio-theme="DRACULA"] ::selection {
+  background: #44475a;
+  color: #f8f8f2;
+}
+
+/* --------------------------------------------------------------------------
+   1. Pink focus rings on cards and rows.
+   These components draw their ring with --secondary-color. Re-pointing the
+   variable on the ring element itself (not the whole card) turns the ring
+   pink and leaves badges, progress bars and fills inside the card purple.
+   -------------------------------------------------------------------------- */
+
+html[data-nuvio-theme="DRACULA"] .home-poster-card.focused .home-poster-frame,
+html[data-nuvio-theme="DRACULA"] .home-collection-card.focused .home-poster-frame,
+html[data-nuvio-theme="DRACULA"] .home-continue-card.focused .home-continue-media,
+html[data-nuvio-theme="DRACULA"] .home-seeall-card.focused .home-seeall-card-inner,
+html[data-nuvio-theme="DRACULA"] .home-row-see-all.focused,
+html[data-nuvio-theme="DRACULA"] .home-progress-card.focused,
+html[data-nuvio-theme="DRACULA"] .search-result-card.focused .search-result-poster-wrap,
+html[data-nuvio-theme="DRACULA"] .search-seeall-card.focused .search-seeall-inner,
+html[data-nuvio-theme="DRACULA"] .search-nav-item.focused,
+html[data-nuvio-theme="DRACULA"] .search-input-field.focused,
+html[data-nuvio-theme="DRACULA"] .search-discover-btn.focused,
+html[data-nuvio-theme="DRACULA"] .search-voice-btn.focused,
+html[data-nuvio-theme="DRACULA"] .search-recent-query.focused,
+html[data-nuvio-theme="DRACULA"] .search-recent-clear.focused,
+html[data-nuvio-theme="DRACULA"] .search-recent-remove.focused,
+html[data-nuvio-theme="DRACULA"] .discover-card.focused .discover-card-poster,
+html[data-nuvio-theme="DRACULA"] .discover-action-card.focused .discover-action-card-inner,
+html[data-nuvio-theme="DRACULA"] .seeall-card.focused .seeall-card-poster-wrap,
+html[data-nuvio-theme="DRACULA"] .tmdb-entity-card.focused .tmdb-entity-card-poster-wrap,
+html[data-nuvio-theme="DRACULA"] .folder-detail-tab.focused,
+html[data-nuvio-theme="DRACULA"] .series-stream-filter.focused,
+html[data-nuvio-theme="DRACULA"] .series-stream-card.focused,
+html[data-nuvio-theme="DRACULA"] .stream-route-card.focused,
+html[data-nuvio-theme="DRACULA"] .stream-route-chip.focused,
+html[data-nuvio-theme="DRACULA"] .profile-editor-tab.focused,
+html[data-nuvio-theme="DRACULA"] .profile-background-tile.focused,
+html[data-nuvio-theme="DRACULA"] .profile-avatar-category.focused,
+html[data-nuvio-theme="DRACULA"] .profile-overlay-button.focused,
+html[data-nuvio-theme="DRACULA"] .profile-dialog-button.focused,
+html[data-nuvio-theme="DRACULA"] .player-still-watching-btn.focused {
+  --secondary-color: #ff79c6;
+  --secondary-color-rgb-legacy: 255, 121, 198;
+}
+
+/* Rings that the stock UI hard-codes white. */
+html[data-nuvio-theme="DRACULA"] .performance-constrained .series-primary-btn.focused,
+html[data-nuvio-theme="DRACULA"] .performance-constrained .series-secondary-btn.focused,
+html[data-nuvio-theme="DRACULA"] .performance-constrained .series-circle-btn.focused {
+  box-shadow: inset 0 0 0 4px #ff79c6 !important;
+}
+
+/* --------------------------------------------------------------------------
+   2. Purple focus fill where the stock UI turns a control white.
+   -------------------------------------------------------------------------- */
+
+html[data-nuvio-theme="DRACULA"] .qr-action-btn.focused,
+html[data-nuvio-theme="DRACULA"] .qr-server-menu-item.focused,
+html[data-nuvio-theme="DRACULA"] .nuvio-dialog-button.focused,
+html[data-nuvio-theme="DRACULA"] .nuvio-dialog-button.poster-list-picker-list-button.focused,
+html[data-nuvio-theme="DRACULA"]
+  .nuvio-dialog-button.poster-list-picker-list-button.selected.focused,
+html[data-nuvio-theme="DRACULA"] .library-view-mode-button.focused,
+html[data-nuvio-theme="DRACULA"] .player-control-btn.focused,
+html[data-nuvio-theme="DRACULA"] .player-control-btn.is-primary.focused,
+html[data-nuvio-theme="DRACULA"] .player-dialog-step.focused,
+html[data-nuvio-theme="DRACULA"] .player-post-play-primary.focused,
+html[data-nuvio-theme="DRACULA"] .player-post-play-primary:focus,
+html[data-nuvio-theme="DRACULA"] .series-primary-btn.focused,
+html[data-nuvio-theme="DRACULA"] .series-circle-btn.is-selected.focused,
+html[data-nuvio-theme="DRACULA"] .series-circle-btn.is-library-selected.focused,
+html[data-nuvio-theme="DRACULA"] .cast-filmography-tabs.has-focus .cast-filmography-tab.is-selected,
+html[data-nuvio-theme="DRACULA"] .party-key.focused,
+html[data-nuvio-theme="DRACULA"] .rating-actions .rating-action.focused {
+  background: #bd93f9;
+  border-color: #bd93f9;
+  color: #21222c;
+}
+
+html[data-nuvio-theme="DRACULA"] .qr-server-menu-trigger.focused {
+  background: #bd93f9;
+  border-color: #ff79c6;
+  color: #21222c;
+}
+
+html[data-nuvio-theme="DRACULA"] .player-control-btn.focused .player-control-icon-mask {
+  background-color: #21222c;
+}
+
+/* Destructive confirmations read as danger, not as a neutral pill. */
+html[data-nuvio-theme="DRACULA"] .nuvio-dialog-button.nuvio-dialog-button-danger.focused {
+  background: #ff5555;
+  border-color: #ff5555;
+  color: #21222c;
+}
+
+/* --------------------------------------------------------------------------
+   3. Foreground instead of pure white for bright surfaces at rest.
+   The QR code frame and the company-logo cards stay pure white on purpose:
+   phones need full contrast to scan, and studio logos are drawn for white.
+   -------------------------------------------------------------------------- */
+
+html[data-nuvio-theme="DRACULA"] .series-primary-btn,
+html[data-nuvio-theme="DRACULA"] .player-post-play-primary,
+html[data-nuvio-theme="DRACULA"]
+  .player-next-episode-card-inner.is-selected
+  .player-next-episode-pill.is-playable {
+  background: #f8f8f2;
+  border-color: #f8f8f2;
+  color: #21222c;
+}
+
+html[data-nuvio-theme="DRACULA"] .settings-toggle-thumb,
+html[data-nuvio-theme="DRACULA"] .profile-pin-dot,
+html[data-nuvio-theme="DRACULA"] .player-control-icon-mask {
+  background-color: #f8f8f2;
+}
+
+/* "On" reads at a glance: solid purple track, light thumb. */
+html[data-nuvio-theme="DRACULA"] .settings-toggle-pill.is-checked {
+  background: #bd93f9;
+}
+
+/* Focused text fields: light field, ink text, purple edge. */
+html[data-nuvio-theme="DRACULA"] .qr-auth-input.focused,
+html[data-nuvio-theme="DRACULA"] .qr-auth-input:focus,
+html[data-nuvio-theme="DRACULA"] .settings-text-dialog-field.focused,
+html[data-nuvio-theme="DRACULA"] .settings-text-dialog-field:focus {
+  background: #f8f8f2;
+  border-color: #bd93f9;
+  color: #21222c;
+}
+
+/* --------------------------------------------------------------------------
+   4. Progress uses the purple-to-pink end of the Dracula gradient.
+   -------------------------------------------------------------------------- */
+
+html[data-nuvio-theme="DRACULA"] .home-progress-fill,
+html[data-nuvio-theme="DRACULA"] .player-chapter-progress-fill,
+html[data-nuvio-theme="DRACULA"] .detail-trailer-progress-fill {
+  background: #bd93f9;
+  background: linear-gradient(90deg, #bd93f9 0%, #ff79c6 100%);
+}

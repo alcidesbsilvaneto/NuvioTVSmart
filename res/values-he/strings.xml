@@ -2793,6 +2793,7 @@
     <string name="settings.appearance.themes.arcticBlue">כחול ארקטי</string>
     <string name="settings.appearance.themes.graphite">גרפיט</string>
     <string name="settings.appearance.themes.custom">מותאם אישית</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="settings.dialogs.playerPreference">העדפת נגן</string>
     <string name="settings.dialogs.preferredSubtitleLanguage">שפת כתוביות מועדפת</string>
     <string name="settings.dialogs.subtitleRenderMode">מצב עיבוד כתוביות</string>

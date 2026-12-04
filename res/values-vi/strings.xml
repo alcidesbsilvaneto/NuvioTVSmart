@@ -3295,6 +3295,7 @@
     <string name="settings.appearance.themes.arcticBlue">Xanh Bắc Cực</string>
     <string name="settings.appearance.themes.graphite">Than chì</string>
     <string name="settings.appearance.themes.custom">Tùy chỉnh</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="common.none">Không có</string>
     <string name="common.unknown">Không xác định</string>
     <string name="detail.library">Thư viện</string>

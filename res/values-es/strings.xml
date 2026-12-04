@@ -3217,6 +3217,7 @@ Utilizas esta función bajo tu entera responsabilidad. P2P se puede desactivar e
     <string name="settings.appearance.themes.arcticBlue">Azul ártico</string>
     <string name="settings.appearance.themes.graphite">Grafito</string>
     <string name="settings.appearance.themes.custom">Personalizado</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="common.none">Ninguno</string>
     <string name="common.unknown">Desconocido</string>
     <string name="detail.library">Biblioteca</string>

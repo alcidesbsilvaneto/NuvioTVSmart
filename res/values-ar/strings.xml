@@ -3122,6 +3122,7 @@
     <string name="home.removeContinueWatching">إزالة من "متابعة المشاهدة"</string>
     <string name="settings.account.signOutSubtitle">افصل هذا التلفزيون عن حسابك.</string>
     <string name="settings.appearance.themes.custom">مخصص</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="settings.dialogs.playerPreference">تفضيلات المشغل</string>
     <string name="settings.integration.tmdb.apiKey.prompt">مفتاح واجهة برمجة تطبيقات TMDB</string>
     <string name="settings.integration.tmdb.apiKey.subtitle">تكوين بيانات اعتماد TMDB</string>

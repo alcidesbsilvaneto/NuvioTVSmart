@@ -3227,6 +3227,7 @@
     <string name="settings.appearance.themes.arcticBlue">Arktická</string>
     <string name="settings.appearance.themes.graphite">Grafitová</string>
     <string name="settings.appearance.themes.custom">Vlastné</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="common.none">Žiadne</string>
     <string name="common.unknown">Neznáme</string>
     <string name="detail.library">Knižnica</string>

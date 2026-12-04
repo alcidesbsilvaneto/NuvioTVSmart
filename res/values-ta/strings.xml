@@ -2939,6 +2939,7 @@
     <string name="settings.appearance.themes.arcticBlue">ஆர்க்டிக் நீலம்</string>
     <string name="settings.appearance.themes.graphite">கிராஃபைட்</string>
     <string name="settings.appearance.themes.custom">தனிப்பயன்</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="settings.dialogs.playerPreference">பிளேயர் விருப்பம்</string>
     <string name="settings.dialogs.preferredSubtitleLanguage">விருப்பமான வசனவரி மொழி.</string>
     <string name="settings.dialogs.subtitleRenderMode">துணைத்தலைப்பு காட்சி முறை</string>

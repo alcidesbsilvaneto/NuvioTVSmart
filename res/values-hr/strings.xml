@@ -2799,6 +2799,7 @@
     <string name="settings.appearance.themes.arcticBlue">Arktičko plava</string>
     <string name="settings.appearance.themes.graphite">Grafit</string>
     <string name="settings.appearance.themes.custom">Prilagođena</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="settings.dialogs.playerPreference">Preferencije playera</string>
     <string name="settings.dialogs.preferredSubtitleLanguage">Preferirani jezik titlova.</string>
     <string name="settings.dialogs.subtitleRenderMode">Način iscrtavanja titlova</string>

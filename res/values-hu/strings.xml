@@ -2791,6 +2791,7 @@ Próbálj meg egy másik forrást. [%1$s]</string>
     <string name="settings.appearance.themes.arcticBlue">Jégkék</string>
     <string name="settings.appearance.themes.graphite">Grafit</string>
     <string name="settings.appearance.themes.custom">Egyéni</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="settings.dialogs.playerPreference">Előnyben részesített lejátszó</string>
     <string name="settings.dialogs.preferredSubtitleLanguage">Feliratok előnyben részesített nyelve</string>
     <string name="settings.dialogs.subtitleRenderMode">Feliratmegjelenítési mód</string>

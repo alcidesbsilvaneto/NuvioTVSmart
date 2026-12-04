@@ -3022,6 +3022,7 @@
     <string name="settings.appearance.themes.arcticBlue">Albastru arctic</string>
     <string name="settings.appearance.themes.graphite">Graphite</string>
     <string name="settings.appearance.themes.custom">Personalizat</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="settings.dialogs.playerPreference">Preferințe player</string>
     <string name="settings.dialogs.preferredSubtitleLanguage">Limba preferată pentru subtitrări</string>
     <string name="settings.dialogs.subtitleRenderMode">Modul de afișare a subtitrărilor</string>

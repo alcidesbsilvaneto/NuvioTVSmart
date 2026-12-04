@@ -2809,6 +2809,7 @@
     <string name="settings.appearance.themes.arcticBlue">আর্কটিক ব্লু</string>
     <string name="settings.appearance.themes.graphite">গ্রাফাইট</string>
     <string name="settings.appearance.themes.custom">কাস্টম</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="settings.dialogs.playerPreference">প্লেয়ার পছন্দ</string>
     <string name="settings.dialogs.preferredSubtitleLanguage">পছন্দের সাবটাইটেলের ভাষা।</string>
     <string name="settings.dialogs.subtitleRenderMode">উপশিরোনাম রেন্ডার মোড</string>

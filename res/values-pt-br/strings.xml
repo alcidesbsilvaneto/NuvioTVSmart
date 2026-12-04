@@ -3229,6 +3229,7 @@
     <string name="settings.appearance.themes.arcticBlue">Azul Ártico</string>
     <string name="settings.appearance.themes.graphite">Grafite</string>
     <string name="settings.appearance.themes.custom">Personalizado</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="settings_tracking_subtitle">Gerenciar conexões com o Trakt e o Simkl</string>
     <string name="layout_cw_card_style">Estilo de cartão</string>
     <string name="audio_trailer_delay_sub">Atraso antes do início da reprodução do trailer</string>

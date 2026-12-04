@@ -2976,6 +2976,7 @@
     <string name="settings.appearance.themes.arcticBlue">आर्कटिक ब्लू</string>
     <string name="settings.appearance.themes.graphite">ग्रेफाइट</string>
     <string name="settings.appearance.themes.custom">कस्टम</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="common.none">कोई नहीं</string>
     <string name="common.unknown">अज्ञात</string>
     <string name="detail.library">लाइब्रेरी</string>

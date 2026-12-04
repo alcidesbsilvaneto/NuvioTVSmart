@@ -2915,6 +2915,7 @@
     <string name="settings.appearance.themes.arcticBlue">Arctic Blue</string>
     <string name="settings.appearance.themes.graphite">Graphite</string>
     <string name="settings.appearance.themes.custom">Brugerdefineret</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="settings.dialogs.playerPreference">Afspillerindstillinger</string>
     <string name="settings.dialogs.preferredSubtitleLanguage">Foretrukket undertekstsprog.</string>
     <string name="settings.dialogs.subtitleRenderMode">Visningsindstilling for undertekster</string>

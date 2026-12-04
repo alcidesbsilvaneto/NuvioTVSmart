@@ -2947,6 +2947,7 @@ Du bruker denne funksjonen helt på eget ansvar. P2P kan deaktiveres når som he
     <string name="settings.appearance.themes.arcticBlue">Arctic Blue</string>
     <string name="settings.appearance.themes.graphite">Graphite</string>
     <string name="settings.appearance.themes.custom">Egendefinert</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="settings.dialogs.playerPreference">Spillerinnstillinger</string>
     <string name="settings.dialogs.preferredSubtitleLanguage">Foretrukket språk for undertekster</string>
     <string name="settings.dialogs.subtitleRenderMode">Visningsmodus for undertekster</string>

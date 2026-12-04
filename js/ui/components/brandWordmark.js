@@ -5,7 +5,8 @@ const BRAND_WORDMARK_ASSETS = Object.freeze({
   JADE: "assets/brand/app_logo_wordmark_jade.png",
   ROSE_GOLD: "assets/brand/app_logo_wordmark_rose_gold.png",
   ARCTIC_BLUE: "assets/brand/app_logo_wordmark_arctic_blue.png",
-  GRAPHITE: "assets/brand/app_logo_wordmark_graphite.png"
+  GRAPHITE: "assets/brand/app_logo_wordmark_graphite.png",
+  DRACULA: "assets/brand/app_logo_wordmark_dracula.png"
 });
 
 function escapeHtml(value = "") {

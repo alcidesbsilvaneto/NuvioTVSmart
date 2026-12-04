@@ -2939,6 +2939,7 @@
     <string name="settings.appearance.themes.arcticBlue">Arctic Blue</string>
     <string name="settings.appearance.themes.graphite">Graphite</string>
     <string name="settings.appearance.themes.custom">Benutzerdefiniert</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="settings.dialogs.playerPreference">Player-Einstellungen</string>
     <string name="settings.dialogs.preferredSubtitleLanguage">Bevorzugte Untertitelsprache</string>
     <string name="settings.dialogs.subtitleRenderMode">Darstellungsmodus für Untertitel</string>

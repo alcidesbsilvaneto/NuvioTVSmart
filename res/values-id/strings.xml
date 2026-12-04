@@ -2940,6 +2940,7 @@
     <string name="settings.appearance.themes.arcticBlue">Biru Arktik</string>
     <string name="settings.appearance.themes.graphite">Graphite</string>
     <string name="settings.appearance.themes.custom">Kustom</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="settings.dialogs.playerPreference">Preferensi pemutar</string>
     <string name="settings.dialogs.preferredSubtitleLanguage">Bahasa subtitle yang diutamakan.</string>
     <string name="settings.dialogs.subtitleRenderMode">Mode tampilan subtitle</string>

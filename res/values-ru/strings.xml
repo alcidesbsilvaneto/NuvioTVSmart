@@ -3078,6 +3078,7 @@
     <string name="settings.appearance.themes.arcticBlue">Арктический синий</string>
     <string name="settings.appearance.themes.graphite">Графит</string>
     <string name="settings.appearance.themes.custom">Пользовательский</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="settings.dialogs.playerPreference">Настройки проигрывателя</string>
     <string name="settings.dialogs.preferredSubtitleLanguage">Предпочитаемый язык субтитров.</string>
     <string name="settings.dialogs.subtitleRenderMode">Режим отображения субтитров</string>

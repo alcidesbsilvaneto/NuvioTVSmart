@@ -3039,6 +3039,7 @@
     <string name="settings.appearance.themes.arcticBlue">Azul Ártico</string>
     <string name="settings.appearance.themes.graphite">Grafite</string>
     <string name="settings.appearance.themes.custom">Personalizado</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="detail.resume">Retomar</string>
     <string name="detail.resumeEpisodeShort">Retomar S{{season}} E{{episode}}</string>
     <string name="detail.playFromBeginning">Reproduzir desde o início</string>

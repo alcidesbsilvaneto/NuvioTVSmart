@@ -2920,6 +2920,7 @@
     <string name="settings.appearance.themes.arcticBlue">Арктичний синій</string>
     <string name="settings.appearance.themes.graphite">Graphite</string>
     <string name="settings.appearance.themes.custom">Користувацький</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="settings.dialogs.playerPreference">Налаштування програвача</string>
     <string name="settings.dialogs.preferredSubtitleLanguage">Бажана мова субтитрів.</string>
     <string name="settings.dialogs.subtitleRenderMode">Режим відображення субтитрів</string>

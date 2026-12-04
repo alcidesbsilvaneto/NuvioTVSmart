@@ -3092,6 +3092,7 @@
     <string name="settings.appearance.themes.arcticBlue">極地藍</string>
     <string name="settings.appearance.themes.graphite">石墨</string>
     <string name="settings.appearance.themes.custom">自訂</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="settings.dialogs.playerPreference">播放器偏好設定</string>
     <string name="settings.dialogs.preferredSubtitleLanguage">偏好的字幕語言。</string>
     <string name="settings.dialogs.subtitleRenderMode">字幕渲染模式</string>

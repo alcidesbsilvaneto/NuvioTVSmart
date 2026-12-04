@@ -2984,6 +2984,7 @@
     <string name="settings.appearance.themes.arcticBlue">アークティックブルー</string>
     <string name="settings.appearance.themes.graphite">Graphite</string>
     <string name="settings.appearance.themes.custom">カスタム</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="common.none">なし</string>
     <string name="common.unknown">不明</string>
     <string name="detail.library">ライブラリ</string>

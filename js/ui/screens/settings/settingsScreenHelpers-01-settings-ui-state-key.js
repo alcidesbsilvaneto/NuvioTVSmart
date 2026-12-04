@@ -216,6 +216,12 @@ export const THEME_OPTIONS = [
     onColor: "#111111"
   },
   {
+    id: "DRACULA",
+    labelKey: "settings.appearance.themes.dracula",
+    color: "#bd93f9",
+    onColor: "#21222c"
+  },
+  {
     id: "WHITE",
     labelKey: "settings.appearance.themes.white",
     color: "#f5f5f5",

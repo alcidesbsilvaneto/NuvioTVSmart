@@ -3309,6 +3309,7 @@
     <string name="settings.appearance.themes.arcticBlue">Arktyczny</string>
     <string name="settings.appearance.themes.graphite">Grafit</string>
     <string name="settings.appearance.themes.custom">Niestandardowy</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="common.none">Brak</string>
     <string name="common.unknown">Nieznany</string>
     <string name="detail.library">Biblioteka</string>

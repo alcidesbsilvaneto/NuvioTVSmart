@@ -2940,6 +2940,7 @@
     <string name="settings.appearance.themes.arcticBlue">Arktinė mėlyna</string>
     <string name="settings.appearance.themes.graphite">Grafitas</string>
     <string name="settings.appearance.themes.custom">Pasirinktinis</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="settings.dialogs.playerPreference">Grotuvo nustatymai</string>
     <string name="settings.dialogs.preferredSubtitleLanguage">Pageidaujama subtitrų kalba</string>
     <string name="settings.dialogs.subtitleRenderMode">Subtitrų atvaizdavimo režimas</string>

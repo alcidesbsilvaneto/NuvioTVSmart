@@ -2976,6 +2976,7 @@
     <string name="settings.appearance.themes.arcticBlue">Arctic Blue</string>
     <string name="settings.appearance.themes.graphite">Graphite</string>
     <string name="settings.appearance.themes.custom">Po meri</string>
+    <string name="settings.appearance.themes.dracula">Dracula</string>
     <string name="common.none">Brez</string>
     <string name="common.unknown">Neznano</string>
     <string name="detail.library">Knjižnica</string>
