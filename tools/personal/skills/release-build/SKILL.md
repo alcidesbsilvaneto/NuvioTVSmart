@@ -102,11 +102,11 @@ The log is `.git/personal-build-tests.log`. Find the first failing test.
 Keep it short:
 
 - Release and version built, and the features merged (`==> Done:` line).
-- The package's full absolute path, written out in one piece as the script
-  prints it (for example
-  `/Users/<you>/Projetos/pessoais/nuvio/test-builds/NuvioTV-webOS-1.5.5-personal.ipk`),
-  and its folder's full path too. Never a bare file name or `test-builds/...`.
-  Add its size (`ls -lh`).
+- The full absolute path of the folder that holds the package, on its own
+  line in a code block, for example
+  `/Users/<you>/Projetos/pessoais/nuvio/test-builds`. Get it with
+  `cd "$(git rev-parse --git-common-dir)/.." && pwd`, plus `/test-builds`.
+  Then the file name and its size (`ls -lh`).
 - Conflicts resolved and anything skipped or still open.
 - What was not checked (for example: not installed or tried on a TV).
 
