@@ -78,6 +78,14 @@ FEATURES=$(git show "$tools_ref:tools/personal/features.txt" | sed -e 's/#.*//' 
 git show "$tools_ref:tools/personal/CLAUDE.md" > "$REPO/CLAUDE.md"
 grep -qx 'CLAUDE.md' "$COMMON/info/exclude" 2>/dev/null || echo 'CLAUDE.md' >> "$COMMON/info/exclude"
 
+# Install the Claude skills from the versioned copy into .claude/skills/.
+# They stay untracked too.
+if git cat-file -e "$tools_ref:tools/personal/skills" 2>/dev/null; then
+  mkdir -p "$REPO/.claude/skills"
+  git archive "$tools_ref" tools/personal/skills | tar -x -C "$REPO/.claude/skills" --strip-components=3
+  grep -qx '.claude/skills/' "$COMMON/info/exclude" 2>/dev/null || echo '.claude/skills/' >> "$COMMON/info/exclude"
+fi
+
 say "Preparing build worktree on $BASE"
 if [ ! -d "$BUILD" ]; then
   git worktree prune

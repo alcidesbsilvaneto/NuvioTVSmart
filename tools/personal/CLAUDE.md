@@ -10,6 +10,10 @@ The master copy of this file is `tools/personal/CLAUDE.md` on the
 the copy on `personal-tools`, commit and push it, then run `git mybuild`
 (or `git show personal-tools:tools/personal/CLAUDE.md > CLAUDE.md`).
 
+Claude skills work the same way: the master copies live in
+`tools/personal/skills/<name>/SKILL.md` on `personal-tools`, and `git mybuild`
+copies them into `.claude/skills/` (also in `.git/info/exclude`).
+
 ## Remotes
 
 | Remote     | Repo                                           | Use                                             |
@@ -57,6 +61,9 @@ Keep each feature in its own branch. Do not stack features unless one truly
 needs the other. In that case base it on that branch and say so here.
 
 ## Build a package
+
+In Claude Code, `/release-build [webos|tizen|both]` runs the whole flow:
+preflight checks, `git mybuild`, conflict and test fixes, and a report.
 
 ```sh
 git mybuild              # webOS .ipk on the latest upstream release tag
