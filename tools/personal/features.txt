@@ -3,3 +3,4 @@
 # A local branch wins; otherwise origin/<name> (your fork) is used.
 feat/nerd-stats
 feat/dracula-theme
+feat/personal-updates

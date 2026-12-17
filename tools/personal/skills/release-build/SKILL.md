@@ -13,6 +13,12 @@ the fixes after. Read the root `CLAUDE.md` first if it is not in context.
 Pass the user's arguments straight to `git mybuild` (default: webOS on the
 latest release tag). Add `--push` only when the user asks for it.
 
+The homeserver stack `nuvio-autobuild` (homelab repo) already builds each
+new release and publishes it to the TV's update feed (CLAUDE.md, "Updates on
+the TV"). Use this skill when that build stopped (its Telegram message names
+the conflict or test), or for a build by hand. After you fix a feature branch
+and push it, the homeserver retries on its next check.
+
 ## 1. Preflight (read-only, run together)
 
 From the main checkout (`git rev-parse --git-common-dir` gives `.git`):

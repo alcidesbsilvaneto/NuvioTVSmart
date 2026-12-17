@@ -1,0 +1,3 @@
+# Where personal builds check for app updates (feat/personal-updates).
+# The homeserver stack nuvio-autobuild serves it on the LAN. One URL; # starts a comment.
+http://192.168.0.9:8787/latest.json

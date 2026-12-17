@@ -22,6 +22,10 @@ Usage: git mybuild [webos|tizen|both] [options]
 Env:
   NUVIO_ENV_FILE     runtime config with the API keys
                      (default: ~/.config/nuvio/nuvio.env.js)
+  NUVIO_UPDATE_FEED_URL
+                     where the app checks for updates (default: the URL in
+                     tools/personal/update-feed.url; set it empty to keep
+                     upstream's GitHub releases)
 EOF
 }
 
@@ -126,13 +130,26 @@ if [ ! -d node_modules ] || [ "$(cat node_modules/.personal-lock-hash 2>/dev/nul
   echo "$LOCK_HASH" > node_modules/.personal-lock-hash
 fi
 
+# Node 25+ ships a broken global localStorage; the tests bring their own.
+if node --no-experimental-webstorage -e 0 2>/dev/null; then
+  NODE_OPTIONS="${NODE_OPTIONS:-} --no-experimental-webstorage"
+  export NODE_OPTIONS
+fi
+
+# Our features' own tests are named *.personal.test.mjs, so they need no line in
+# package.json (that line conflicts on almost every release). They always run,
+# even with --skip-tests: they are quick and cover only our code.
+PERSONAL_TESTS=$(find js scripts -name '*.personal.test.mjs' 2>/dev/null | sort)
+if [ -n "$PERSONAL_TESTS" ]; then
+  say "Running our features' tests"
+  # shellcheck disable=SC2086 # one path per word
+  LC_ALL=en_US.UTF-8 TZ=UTC node --test $PERSONAL_TESTS > "$COMMON/personal-build-own-tests.log" 2>&1 ||
+    die "Our features' tests failed. Log: $COMMON/personal-build-own-tests.log"
+  echo "    $(echo "$PERSONAL_TESTS" | wc -l | tr -d ' ') files passed"
+fi
+
 if [ "$SKIP_TESTS" -eq 0 ]; then
   say "Running tests"
-  # Node 25+ ships a broken global localStorage; the tests bring their own.
-  if node --no-experimental-webstorage -e 0 2>/dev/null; then
-    NODE_OPTIONS="${NODE_OPTIONS:-} --no-experimental-webstorage"
-    export NODE_OPTIONS
-  fi
   LC_ALL=en_US.UTF-8 TZ=UTC npm test > "$COMMON/personal-build-tests.log" 2>&1 ||
     die "Tests failed. Log: $COMMON/personal-build-tests.log
 Rerun with --skip-tests to package anyway."
@@ -142,6 +159,27 @@ fi
 say "Building"
 npm run build
 cp "$ENV_FILE" dist/nuvio.env.js
+
+# Point the app's updater at our own feed (feat/personal-updates reads it).
+# Appended to the copy, so the keys file itself never changes.
+if [ "${NUVIO_UPDATE_FEED_URL+set}" = set ]; then
+  FEED_URL=$NUVIO_UPDATE_FEED_URL
+else
+  FEED_URL=$(git show "$tools_ref:tools/personal/update-feed.url" 2>/dev/null |
+    sed -e 's/#.*//' -e 's/[[:space:]]//g' | grep -v '^$' | head -n 1 || true)
+fi
+if [ -n "$FEED_URL" ]; then
+  FEED_JSON=$(node -e 'process.stdout.write(JSON.stringify(process.argv[1]))' "$FEED_URL")
+  cat >> dist/nuvio.env.js <<EOF
+
+;(function personalUpdateFeed() {
+  var root = typeof globalThis !== "undefined" ? globalThis : window;
+  root.__NUVIO_ENV__ = root.__NUVIO_ENV__ || {};
+  root.__NUVIO_ENV__.NUVIO_UPDATE_FEED_URL = $FEED_JSON;
+}());
+EOF
+  echo "    update feed: $FEED_URL"
+fi
 
 mkdir -p "$OUT_DIR"
 package() {

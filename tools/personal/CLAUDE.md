@@ -81,9 +81,11 @@ commit packages.
 
 What it does: it fetches upstream and origin, then recreates `personal` from
 the base in a private worktree at `.git/personal-build`. It merges each feature
-from `features.txt`, runs `npm ci` when the lockfile changed, runs `npm test`
-(log in `.git/personal-build-tests.log`), builds, copies the runtime config
-into `dist/nuvio.env.js` and packages. It never touches your own checkouts.
+from `features.txt`, runs `npm ci` when the lockfile changed, runs our
+features' own tests (`*.personal.test.mjs`, even with `--skip-tests`), runs
+`npm test` (log in `.git/personal-build-tests.log`), builds, copies the runtime
+config into `dist/nuvio.env.js`, adds the update feed URL to that copy (see
+"Updates on the TV") and packages. It never touches your own checkouts.
 Only committed work on a feature branch ends up in the build.
 
 `git mybuild` is a repo-local git alias. It runs the script straight from the
@@ -95,6 +97,34 @@ git config alias.mybuild '!f() { t=$(mktemp); git show personal-tools:tools/pers
 git config rerere.enabled true
 git config rerere.autoupdate true
 ```
+
+Tests for our own features go in files named `*.personal.test.mjs`. The
+build finds them itself, so they need no line in `package.json`: that line
+changes on almost every release and would conflict each time.
+
+## Updates on the TV
+
+Since 1.6.2 the app updates itself on webOS. Upstream's updater installs
+NuvioMedia's release, which would replace our build and drop our features.
+`feat/personal-updates` makes the updater read `NUVIO_UPDATE_FEED_URL` from the
+runtime config, and `git mybuild` adds that URL to the packaged
+`nuvio.env.js` (from `tools/personal/update-feed.url`, or the
+`NUVIO_UPDATE_FEED_URL` environment variable; set it empty for upstream's
+feed). The keys file itself never changes.
+
+The feed lives on the homeserver, LAN only, so the package with our keys never
+leaves home. The `nuvio-autobuild` stack in the homelab repo
+(`homeserver-kit/stacks/nuvio-autobuild`) checks upstream every few hours.
+On a new release it runs `my-build.sh`, publishes the `.ipk` and a
+`latest.json` shaped like GitHub's latest-release JSON at
+`http://192.168.0.9:8787/`, and sends a Telegram message. On a merge conflict
+or a failing test it sends the log instead and publishes nothing, except when
+every failing test also fails on the bare release: then it builds with
+`--skip-tests` and says so.
+
+The updater compares version numbers only. A rebuild on the same upstream
+release (a feature change, say) is not offered to the TV: install that one by
+hand. The first build with `feat/personal-updates` also goes on by hand.
 
 Install on the TV: the webOS package keeps the official app ID
 (`space.nuvio.webos`), so it installs over the official app and keeps its data.
