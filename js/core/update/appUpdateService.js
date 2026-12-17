@@ -5,6 +5,27 @@ const DEFAULT_TIMEOUT_MS = 8000;
 const DEFAULT_RETRY_DELAY_MS = 2000;
 const DEFAULT_MAX_ATTEMPTS = 2;
 
+// Personal builds: NUVIO_UPDATE_FEED_URL in the runtime env points the updater
+// at a self-hosted feed shaped like GitHub's "latest release" JSON. Its
+// packages must then come from the feed's own origin.
+export function updateFeedUrl() {
+  const root = typeof globalThis !== "undefined" ? globalThis : {};
+  const env = root.__NUVIO_ENV__ || {};
+  return String(env.NUVIO_UPDATE_FEED_URL || "").trim();
+}
+
+function isTrustedWebosPackageUrl(url) {
+  const feed = updateFeedUrl();
+  if (!feed) {
+    return /^https:\/\/github\.com\/NuvioMedia\//i.test(url);
+  }
+  try {
+    return new URL(url).origin === new URL(feed).origin;
+  } catch (_error) {
+    return false;
+  }
+}
+
 export function normalizeAppVersion(raw) {
   return String(raw || "")
     .trim()
@@ -67,7 +88,7 @@ export function parseWebosPackage(release, tag) {
   const asset = assets.find((item) => names.has(item?.name));
   const url = String(asset?.browser_download_url || "");
   const digest = String(asset?.digest || "").match(/^sha256:([0-9a-f]{64})$/i);
-  if (!digest || !/^https:\/\/github\.com\/NuvioMedia\//i.test(url)) {
+  if (!digest || !isTrustedWebosPackageUrl(url)) {
     return null;
   }
   return { url, sha256: digest[1].toLowerCase() };
@@ -137,7 +158,7 @@ export async function getLatestAppUpdate({
 
   return withRequestTimeout(
     async (signal) => {
-      const response = await fetchImpl(LATEST_RELEASE_URL, {
+      const response = await fetchImpl(updateFeedUrl() || LATEST_RELEASE_URL, {
         method: "GET",
         headers: {
           Accept: "application/vnd.github+json"
