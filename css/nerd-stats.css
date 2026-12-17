@@ -1,4 +1,6 @@
-/* Player nerd stats panel (Settings > Playback > Nerd Stats). */
+/* Player nerd stats panel (Settings > Playback > Nerd Stats). Not a numbered
+   components-N.css: upstream keeps adding those, and the build bundles any
+   extra stylesheet on its own. */
 .player-nerd-stats {
   position: absolute;
   top: min(2.5vw, 48px);
